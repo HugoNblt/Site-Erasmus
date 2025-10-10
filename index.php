@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <!-- <link rel="icon" href="images/Github_Logo.svg"></link> -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Site ERASMUS</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+        <body>
+            <div class="off-screen-menu">
+                <ul>
+                    <li><a href="index.php">Accueil</a></li>
+                    <li><a href="actus.php">Posts d'actualité</a></li>
+                    <li><a href="galerie.php">Galerie</a></li>
+                </ul>
+            </div>
+            <div class="body_wrapper">
+                <div class="sidebar">
+                    <div class="ham-menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <div class="socials">
+                        <a href="https://github.com/HugoNblt" target="_blank"><img src="images/Github_Logo.svg" alt="Logo Github"></a>
+                        <a href="https://www.linkedin.com/in/hugo-noblot-4b23832aa/" target="_blank"><img src="images/Linkedin_Logo.svg" alt="Logo Linkedin"></a>
+                    </div>
+                </div>
+                <header>
+                    <h2>Journal de Bord Erasmus</h2>
+                </header>
+                <div class="titrePage_container">
+                    <h2>Accueil</h2>
+                </div>
+                <main class="main">
+                    <div class="gray">
+                        <h2>CONTEXTE</h2>
+                        <p class="gray_text">
+                            Moi c'est Hugo, un étudiant <br> <span class="blue">en BUT MMI à Troyes.</span> <br><br>
+                            Vers Décembre 2024 lorsque tout le monde se posaient la question de l'alternance comme de <span class="green">jeunes adultes responsables</span>, moi j'ai pris une grande décision: <br><br> <span class="red">Je vais partir étudier en Finlande...</span> 
+                        </p>
+                    </div>
+
+                    <div class="last_posts">
+                        <div class="lp_title">Derniers Posts
+                            <a href="actus.php">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="arrow" viewBox="0 0 245.65 204.51">
+                                <g id="Calque_1-2" data-name="Calque_1">
+                                    <path d="M0,93.6c.77-1.65,1.34-3.44,2.36-4.91,2.81-4.05,6.83-5.69,11.74-5.68,29.66.05,59.32.03,88.98.03,23.74,0,47.49,0,71.23,0,.87,0,1.74,0,3.2,0-.92-.96-1.47-1.57-2.05-2.15-16.09-16.13-32.19-32.26-48.29-48.39-7.04-7.06-7.04-14.72,0-21.78,2.2-2.21,4.36-4.46,6.62-6.61,5.74-5.45,13.3-5.49,19.17-.18.41.38.81.77,1.2,1.17,28.83,28.83,57.65,57.68,86.51,86.48,4.2,4.19,6.14,9.01,4.22,14.74-.73,2.18-2.16,4.33-3.8,5.97-29.11,29.23-58.28,58.4-87.48,87.55-6.25,6.24-14.06,6.17-20.37-.02-2.23-2.18-4.43-4.38-6.63-6.6-6.32-6.4-6.33-14.1.07-20.5,16.35-16.33,32.73-32.62,49.11-48.92.62-.62,1.36-1.12,2.04-1.67-.08-.24-.16-.47-.24-.71h-2.63c-52.53,0-105.05-.12-157.58.12-8.69.04-14.7-2.6-17.41-11.16,0-5.6,0-11.19,0-16.79Z"/>
+                                </g>
+                            </svg>
+                            </a> 
+                        </div>                    
+                    </div>
+
+                    <div class="gray">
+                        <h2 class="gray_title">A Propos</h2>
+                        <p class="gray_text">
+                            Etant en <span class="blue">parcours dev</span>, je trouve pertinent de faire un site à ce sujet. Cela me donne <span class="red">un petit projet</span> à coté des cours et des petits challenges techniques à relever comme par exemple essayer d'optimiser un maximum le chargement du site...
+                        </p>
+                    </div>
+                </main>
+            </div>
+            <script src="script.js"></script>
+        </body>
+</html>
