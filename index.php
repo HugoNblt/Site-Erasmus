@@ -53,7 +53,10 @@
                             </a> 
                         </div>                    
                     </div>
-
+                    <div class="location">
+                            <h2>Ou j'étudie</h2>
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2136.5320093501223!2d23.806180913066406!3d61.503772075638345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x468ed8a8fea5ba37%3A0xfcd8ddab97a3ecf8!2sUniversit%C3%A9%20des%20sciences%20appliqu%C3%A9es%20de%20Tampere!5e1!3m2!1sfr!2sfr!4v1760520632947!5m2!1sfr!2sfr" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
                     <div class="gray">
                         <h2 class="gray_title">A Propos</h2>
                         <p class="gray_text">
