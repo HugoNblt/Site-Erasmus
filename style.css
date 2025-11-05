@@ -60,7 +60,7 @@ body, html{
 }
 /* ham menu */
 .ham-menu {
-   top: 82px;
+   top: 75px;
     height: 50px;
     width: 40px;
     position: relative;
@@ -123,6 +123,9 @@ header{
     grid-row: 2;
 
 }
+.titrePage_container ul{
+    display: none;
+}
 .main{
     grid-row: 3/5;
     display: flex;
@@ -171,6 +174,15 @@ box-shadow: 0px 0px 19px -3px rgba(0,0,0,0.56);
     text-align: center;
     justify-content: space-evenly;
     align-items:center;
+}
+.lp_title a{
+    height: 40px;
+}
+.lp_title div{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    justify-content: center;
 }
 
 .arrow{
@@ -291,37 +303,72 @@ box-shadow: 0px 0px 19px -3px rgba(0,0,0,0.56);
         width: 400px;
     }
         .body_wrapper{
-
     grid-template-columns: 75px auto;
 }
 }
 
 
 @media (min-width: 760px) {
-    .last_posts{
-        height: 524px;
-    }
-    .sidebar{
-        grid-template-rows: 90px 10% 65%;
-    }
-    .gray, .actu{
-        width: 90%;
-        margin: 10px;
-    }
-    .main{
+    main{
         display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
-        flex-direction: row;
+        padding: 10px;
     }
-    .last_posts{
-        width: 90%;
-        height: 280px;
-    }
-    .location{
-        width: 90%;
+    .location {
+    width: 98%;
     }
     .location iframe{
-        width: 96%;
+    width: 95%;
     }
+    .gray.gray:nth-child(1){
+        width: 90%;
+        margin: 10px;
+        height: 360px;
+    }
+
+    .last_posts{
+        margin: 10px;
+        width: 90%;
+        height: 360px;
+    }
+
+    .desktop_flex{
+        display: flex;
+        flex-direction: row;
+    }
+    .body_wrapper{
+        display: flex;
+        flex-direction: column;
+    }
+    .sidebar, .ham-menu{
+        display: none;
+    }
+    .titrePage_container{
+    height: 135px;
+    display: flex;
+    flex-direction: column;
+}
+.titrePage_container ul{
+    display: flex;
+    width: fit-content;
+    gap: 20px;
+    padding: 0;
+    list-style-type: none;
+    font-family: 'Itim-Regular';
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+.titrePage_container ul a{
+    color: rgb(171, 226, 189);
+    text-decoration: underline;
+}
+.titrePage_container h2{
+    margin: 0;
+}
+header{
+    min-height: 80px;
+}
+.gray{
+    width: 98%;
+    margin: 10px;
+}
 }

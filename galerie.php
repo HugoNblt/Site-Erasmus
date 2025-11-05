@@ -26,7 +26,12 @@
                     <h2>Journal de Bord Erasmus</h2>
                 </header>
                 <div class="titrePage_container">
-                    <h2>Galerie</h2>
+                <h2>Galerie</h2>
+                <ul>
+                    <li><a href="index.php">Accueil</a></li>
+                    <li><a href="actus.php">Posts d'actualité</a></li>
+                    <li><a href="galerie.php">Galerie</a></li>
+                </ul>
                 </div>
                 <main class="main">
                     <div class="actu">

@@ -31,9 +31,15 @@
                     <h2>Journal de Bord Erasmus</h2>
                 </header>
                 <div class="titrePage_container">
-                    <h2>Accueil</h2>
+                <h2>Accueil</h2>
+                <ul>
+                    <li><a href="index.php">Accueil</a></li>
+                    <li><a href="actus.php">Posts d'actualité</a></li>
+                    <li><a href="galerie.php">Galerie</a></li>
+                </ul>
                 </div>
                 <main class="main">
+                    <div class="desktop_flex">
                     <div class="gray">
                         <h2>CONTEXTE</h2>
                         <p class="gray_text">
@@ -43,7 +49,7 @@
                     </div>
 
                     <div class="last_posts">
-                        <div class="lp_title">Derniers Posts
+                        <div class="lp_title"><div>Derniers Posts
                             <a href="actus.php">
                                 <svg xmlns="http://www.w3.org/2000/svg" class="arrow" viewBox="0 0 245.65 204.51">
                                 <g id="Calque_1-2" data-name="Calque_1">
@@ -51,7 +57,9 @@
                                 </g>
                             </svg>
                             </a> 
+                            </div>
                         </div>                    
+                    </div>
                     </div>
                     <div class="location">
                             <h2>Ou j'étudie</h2>
