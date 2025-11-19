@@ -21,6 +21,11 @@
                         <span></span>
                         <span></span>
                     </div>
+                    <div class="socials">
+                        <a href="https://github.com/HugoNblt" target="_blank"><img src="images/Github_Logo.svg" alt="Logo Github"></a>
+                        <a href="https://www.linkedin.com/in/hugo-noblot-4b23832aa/" target="_blank"><img src="images/Linkedin_Logo.svg" alt="Logo Linkedin"></a>
+                        <a href="https://www.instagram.com/hugo11.05/" target="_blank"><img src="images/Instagram_Logo.png" alt="Logo Instagram"></a>
+                    </div>
                 </div>
                 <header>
                     <h2>Journal de Bord Erasmus</h2>
