@@ -4,7 +4,7 @@
         <!-- <link rel="icon" href="images/Github_Logo.svg"></link> -->
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Site ERASMUS</title>
+        <title>Journal de Bord Erasmus NOBLOT Hugo</title>
         <link rel="stylesheet" href="style.css">
     </head>
         <body>
@@ -29,7 +29,8 @@
                     </div>
                 </div>
                 <header>
-                    <h2>Journal de Bord Erasmus</h2>
+                    <h2>Journal de Bord d'un Francais sous -20°</h2>
+                    <h5>Les aventures d'un étudiant parachuté en Finlande</h5>
                 </header>
                 <div class="titrePage_container">
                 <h2>Accueil</h2>
@@ -91,7 +92,9 @@
                     <div class="gray">
                         <h2 class="gray_title">A Propos</h2>
                         <p class="gray_text">
-                            Etant en <span class="blue">parcours dev</span>, je trouve pertinent de faire un site à ce sujet. Cela me donne <span class="red">un petit projet</span> à coté des cours et des petits challenges techniques à relever comme par exemple essayer d'optimiser un maximum le chargement du site...
+                            Etant dans <span class="blue">une formation axée sur le dev</span>, je trouve pertinent de faire un site à ce sujet. Cela me donne <span class="red">un petit projet</span> à coté des courss et <span class="green">me permet de progresser en développement web</span>.<br><br>
+                            Mon voyage Erasmus est aussi l'occasion de <span class="blue">découvrir une nouvelle culture</span>, un nouveau pays et de <span class="red">sortir de ma zone de confort</span>.<br><br>
+                            J'espère que ce site vous plaira et n'hésitez pas à me contacter via les réseaux sociaux si vous avez des questions !
                         </p>
                         <div class="footer_socials">
                             <h2>Retrouvez moi sur</h2>

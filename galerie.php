@@ -28,7 +28,8 @@
                     </div>
                 </div>
                 <header>
-                    <h2>Journal de Bord Erasmus</h2>
+                    <h2>Journal de Bord d'un Francais sous -20°</h2>
+                    <h5>Les aventures d'un étudiant parachuté en Finlande</h5>
                 </header>
                 <div class="titrePage_container">
                 <h2>Galerie</h2>
