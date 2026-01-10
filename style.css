@@ -262,7 +262,7 @@ box-shadow: 0px 0px 19px -3px rgba(0,0,0,0.56);
     color: #003BFF;
 }
 .green{
-    color: #1CD231;
+    color: #0B6518;
 }
 .red{
     color: #DF1818;
@@ -329,9 +329,9 @@ box-shadow: 0px 0px 19px -3px rgba(0,0,0,0.56);
 
 .articles{
     display: flex;
-    justify-content: flex-end;
+    justify-content: center;
     align-items: center;
-    flex-direction: column-reverse;
+    flex-wrap: wrap;
 }
 
 .gray:nth-child(1) .location{
