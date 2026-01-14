@@ -40,13 +40,13 @@
                 </ul>
                 </div>
                 <main class="main">
-                    <p class="gray_text">En cours de developpement...</p>
-                    <!-- <div class="photo">
+                    <div class="photo">
                         <div class="photo_title">
-                            <p>Publié le 20/09/2025</p>
-                            <h2>Titre de l'actu</h2>
+                            <p>Publié le 14/01/2026</p>
+                            <h1>Quelques attractions du parc Särkänniemi</h1>
                         </div>
-                    </div> -->
+                        <img src="images/galerie1.jpg" alt="Linanmaki capturé depuis Lapinniemi">
+                    </div>
                 </main>
             </div>
             <script src="script.js"></script>
